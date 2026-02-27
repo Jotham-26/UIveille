@@ -1,0 +1,92 @@
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f8f9fa, #eef1f5);
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 10%;
+}
+
+/* Titres */
+h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #1f3c88;
+    position: relative;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* Sections */
+section {
+    margin-bottom: 60px;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+/* Paragraphes */
+p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Blocs tendances */
+#minimalisme,
+#interfaces,
+#design {
+    margin-top: 25px;
+    padding: 20px;
+    border-left: 5px solid;
+    background: #f9fafc;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#minimalisme:hover,
+#interfaces:hover,
+#design:hover {
+    background: #eef3ff;
+    transform: scale(1.02);
+}
+
+/* Bouton */
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background: linear-gradient(to right, #6dd5ed, #2193b0);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(33, 147, 176, 0.3);
+}
+
+/* Message dynamique */
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1f3c88;
+}
